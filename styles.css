@@ -9,7 +9,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 var(--fon
 a{color:var(--ink);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--amber-deep);outline-offset:3px}
 h1,h2,h3{margin:0;line-height:1.04;letter-spacing:-.035em;text-wrap:balance;font-weight:800}
-h1{font-size:clamp(38px,6.6vw,88px)}
+h1{font-size:clamp(36px,4.6vw,62px)}
 h2{font-size:clamp(30px,4.4vw,58px)}
 h3{font-size:24px;letter-spacing:-.02em}
 p{margin:0 0 14px}
@@ -30,8 +30,8 @@ section{scroll-margin-top:64px}
 .btn--line{background:none;border-color:var(--ink)}
 .btn--line:hover{background:var(--ink);border-color:var(--ink);color:#fff}
 
-.hero{padding:40px 0 80px}
-.hero__head{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:end;margin-bottom:28px}
+.hero{padding:28px 0 80px}
+.hero__head{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:end;margin-bottom:20px}
 .hero__head p{color:var(--muted);margin:0 0 6px}
 .studio{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px;align-items:stretch}
 .room{--lamp:#FFC15A;position:relative;border-radius:22px;overflow:hidden;background:#fff;min-height:440px}
