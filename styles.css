@@ -129,6 +129,24 @@ details p{max-width:44em;color:var(--muted);padding-bottom:16px}
 .check__list input{flex:none;width:22px;height:22px;accent-color:#E08D00;margin:2px 0 0}
 .check__list input:checked+span{color:var(--muted)}
 
+/* Finished installations */
+.portfolio{padding-block:clamp(54px,8vw,100px);background:var(--white)}
+.portfolio__head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.portfolio__head p{max-width:48ch;color:var(--muted);margin:14px 0 0}
+.portfolio__head .btn{flex:none}
+.portfolio__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}
+.portfolio__item{margin:0;min-width:0}
+.portfolio__item a{display:block;overflow:hidden;border-radius:16px;background:var(--bg)}
+.portfolio__item img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.portfolio__item figcaption{font-size:16px;font-weight:650;margin-top:8px}
+@media (max-width:760px){
+  .portfolio__head{flex-direction:column;align-items:flex-start;gap:16px}
+  .portfolio__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+}
+@media (max-width:460px){
+  .portfolio__grid{grid-template-columns:minmax(0,1fr)}
+}
+
 .contact{background:#fff6e3;padding:88px 0}
 .contact__grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .contact h2{margin-bottom:18px}

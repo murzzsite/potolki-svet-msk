@@ -24,7 +24,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/2TSWE52K6W'
     $('#areaOut').textContent = area.value + ' м²';
     const light = names('input[name="light"]'), nodes = names('input[name="node"]');
     summary = `Потолок около ${area.value} м². Полотно ${names('input[name="finish"]')[0]}. `
-      + `Свет: ${light.length ? light.join(', ') : 'пока не выбран'}, ${names('input[name="warm"]')[0]}.`
+      + `Освещение: ${light.length ? light.join(', ') : 'пока не выбран'}, ${names('input[name="warm"]')[0]}.`
       + (nodes.length ? ` Узлы: ${nodes.join(', ')}.` : '');
     $('#summary').textContent = summary;
     $('#toWa').href = 'https://wa.me/79232291137?text=' + encodeURIComponent('Здравствуйте! Нужен расчёт. ' + summary);
